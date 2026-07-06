@@ -1,54 +1,92 @@
 # 📚 Books to Scrape – Web Scraping Project
 
-Este projeto tem como objetivo realizar **web scraping** do site **Books to Scrape**, coletando informações sobre livros e estruturando os dados para análise.
+A web scraping project built with Python that extracts book information from the **Books to Scrape** website and structures the collected data for analysis.
 
-## 🎯 Objetivo
-Extrair dados de todos os livros disponíveis no site, incluindo:
-- Título
-- Preço
-- Avaliação (rating)
-- Disponibilidade em estoque
+---
 
-## 🌐 Site utilizado
+## 🎯 Objective
+
+Extract book data from all books available on the website, including:
+
+- Title
+- Price
+- Rating
+- Stock Availability
+
+---
+
+## 📂 Project Structure
+
+```text
+books-to-scrape/
+│
+├── notebook.ipynb
+├── scraped_books.csv
+├── README.md
+└── requirements.txt
+```
+
+---
+
+## 🌐 Data Source
+
 - https://books.toscrape.com/
 
-## 🛠️ Tecnologias utilizadas
+---
+
+## 🛠️ Technologies
+
 - Python
 - Requests
 - BeautifulSoup (bs4)
 - Pandas
 - Jupyter Notebook
 
-## 🔄 Metodologia
+---
 
-1. Acesso ao site utilizando requisições HTTP
-2. Identificação da estrutura HTML dos livros
-3. Implementação de paginação dinâmica utilizando o botão **"next"**
-4. Coleta de todos os livros em uma lista acumuladora
-5. Extração e limpeza dos dados:
-   - Título via atributo `title`
-   - Preço convertido para `float`
-   - Avaliação convertida de texto para número
-   - Disponibilidade tratada com `.strip()`
-6. Criação de um DataFrame com pandas
-7. Exportação dos dados para CSV
+## ⚙️ Workflow
 
-## 📊 Estrutura dos dados
+1. Send HTTP requests to the website.
+2. Parse the HTML structure of each page.
+3. Navigate through all pages using dynamic pagination.
+4. Extract book information.
+5. Clean and transform the collected data.
+6. Store the results in a Pandas DataFrame.
+7. Export the dataset to a CSV file.
 
-O dataset final contém as seguintes colunas:
+---
 
-| Coluna | Descrição |
-|------|----------|
-| title | Título do livro |
-| price | Preço do livro |
-| rating | Avaliação (1 a 5) |
-| availability | Disponibilidade em estoque |
+## 📊 Dataset
 
-## 💾 Arquivo gerado
+| Column | Description |
+|---------|-------------|
+| `title` | Book title |
+| `price` | Book price |
+| `rating` | Rating (1–5) |
+| `availability` | Stock availability |
+
+---
+
+## 💾 Output
+
+The project generates the following file:
+
 - `scraped_books.csv`
 
-## 🚀 Resultado
-Foram coletados aproximadamente **1000 livros**, cobrindo todas as páginas do site.
+---
 
-## 📌 Observações
-Este projeto foi desenvolvido com fins educacionais, focando na prática de web scraping e estruturação de dados.
+## 🚀 Results
+
+Successfully scraped data from approximately **1,000 books** across all available pages.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 📌 Disclaimer
+
+This project was developed for educational purposes to practice web scraping, data extraction, and data processing using Python.
